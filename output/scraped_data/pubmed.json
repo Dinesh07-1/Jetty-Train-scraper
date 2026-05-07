@@ -1,0 +1,51 @@
+[
+  {
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/37612456/",
+    "source_type": "pubmed",
+    "pmid": "37612456",
+    "doi": "doi: 10.1007/s00213-023-06377-9",
+    "title": "Potential antidepressant-like effects of N-3 polyunsaturated fatty acids through inhibition of endoplasmic reticulum stress.",
+    "author": "Tang M, Liu T, Shen Y, Wang L, Xue Y, Zhao T, Xie K, Gong Z, Yin T",
+    "authors": [
+      "Tang M",
+      "Liu T",
+      "Shen Y",
+      "Wang L",
+      "Xue Y",
+      "Zhao T",
+      "Xie K",
+      "Gong Z",
+      "Yin T"
+    ],
+    "journal": "Psychopharmacology (Berl)",
+    "volume": "240",
+    "issue": "9",
+    "pages": "1877-1889",
+    "published_date": "2023 Sep",
+    "language": "en",
+    "region": "Unknown",
+    "topic_tags": [
+      "healthcare",
+      "mental health",
+      "education",
+      "research",
+      "biology",
+      "machine learning"
+    ],
+    "abstract": "1. Psychopharmacology (Berl). 2023 Sep;240(9):1877-1889. doi: \n10.1007/s00213-023-06377-9. Epub 2023 Aug 23.\n\nPotential antidepressant-like effects of N-3 polyunsaturated fatty acids through \ninhibition of endoplasmic reticulum stress.\n\nTang M(1)(2)(3), Liu T(1)(2)(3), Shen Y(4), Wang L(4), Xue Y(1)(2)(3), Zhao \nT(1)(2)(3), Xie K(1)(2)(3), Gong Z(5)(6)(7), Yin T(8)(9)(10).\n\nAuthor information:\n(1)Department of Pharmacy, Xiangya Hospital, Central South University, 87 \nXiangya Road, Changsha, 410008, China.\n(2)National Clinical Research Center for Geriatric Disorders, Xiangya Hospital, \nCentral South University, 87 Xiangya Road, Changsha, 410008, China.\n(3)Institute of Hospital Pharmacy, Xiangya Hospital, Central South University, \n87 Xiangya Road, Changsha, 410008, China.\n(4)Mental Health Institute of the Second Xiangya Hospital, Central South \nUniversity, Changsha, 410011, Hunan, China.\n(5)Department of Pharmacy, Xiangya Hospital, Central South University, 87 \nXiangya Road, Changsha, 4",
+    "trust_score": 0.6577,
+    "trust_label": "Medium",
+    "trust_explanation": "Trust: Medium (0.66). Author=0.50, Citations=0.30, Domain=1.00, Recency=0.31, Disclaimer=1.00.",
+    "trust_sub_scores": {
+      "author_credibility": 0.5,
+      "citation_count": 0.3,
+      "domain_authority": 1.0,
+      "recency": 0.3135,
+      "medical_disclaimer_presence": 1.0
+    },
+    "content_chunks": [
+      "1. Psychopharmacology (Berl). 2023 Sep;240(9):1877-1889. doi: 10.1007/s00213-023-06377-9. Epub 2023 Aug 23. Potential antidepressant-like effects of N-3 polyunsaturated fatty acids through inhibition of endoplasmic reticulum stress. Tang M(1)(2)(3), Liu T(1)(2)(3), Shen Y(4), Wang L(4), Xue Y(1)(2)(3), Zhao T(1)(2)(3), Xie K(1)(2)(3), Gong Z(5)(6)(7), Yin T(8)(9)(10). Author information: (1)Department of Pharmacy, Xiangya Hospital, Central South University, 87 Xiangya Road, Changsha, 410008, China. (2)National Clinical Research Center for Geriatric Disorders, Xiangya Hospital, Central South University, 87 Xiangya Road, Changsha, 410008, China. (3)Institute of Hospital Pharmacy, Xiangya Hospital, Central South University, 87 Xiangya Road, Changsha, 410008, China. (4)Mental Health Institute of the Second Xiangya Hospital, Central South University, Changsha, 410011, Hunan, China. (5)Department of Pharmacy, Xiangya Hospital, Central South University, 87 Xiangya Road, Changsha, 410008, China. gongzhicheng2013@163.com. (6)National Clinical Research Center for Geriatric Disorders, Xiangya Hospital, Central South University, 87 Xiangya Road, Changsha, 410008, China. gongzhicheng2013@163.com. (7)Institute of Hospital Pharmacy, Xiangya Hospital, Central South University, 87 Xiangya Road, Changsha, 410008, China. gongzhicheng2013@163.com. (8)Department of Pharmacy, Xiangya Hospital, Central South University, 87 Xiangya Road, Changsha, 410008, China. simon863@vip.sina.com. (9)National Clinical Research Center for Geriatric Disorders, Xiangya Hospital, Central South University, 87 Xiangya Road, Changsha, 410008, China. simon863@vip.sina.com. (10)Institute of Hospital Pharmacy, Xiangya Hospital, Central South University, 87 Xiangya Road, Changsha, 410008, China. simon863@vip.sina.com. RATIONALE: The growing evidence has demonstrated the importance of endoplasmic reticulum stress (ERS) in the pathophysiology of depression. ERS genes were considered to be potential novel therapeutic targets for depression. OBJECTIVES: To clarify the mechanisms of the chronic unpredictable mild stress (CUMS)-induced ERS response and the potential contributing pathways in depression, and further investigate the potential link between N-3 polyunsaturated fatty acids (PUFAs) and stress-induced ERS disturbances. METHODS: This study analyzed the expression of ERS-related genes including GRP78, ATF-4, ATF-6, XBP-1, and CHOP, and sigma-1R with real-time PCR in peripheral blood mononuclear cell (PBMC) RNA samples from participants. All of the rats except for those in the control groups were subjected to 5 consecutive weeks of CUMS to establish the depression model, and the antidepressant effects of N-3 PUFAs were observed by behavior tests. Moreover, the effect of diet and stress on the ERS pathways was also investigated using the western blot. RESULTS: Blood CHOP, ATF-4, and XBP-1 levels were notably elevated in depressed patients relative to healthy individuals. Moreover, increased sigma-1R and decreased ATF-6 implied the protective role of sigma-1R through modulating ERS in patients with depression. Animal studies disclosed the novel findings that supplementary N-3 PUFAs in rats alleviated CUMS-induced disturbance of ERS through the ATF-4/XBP-1/CHOP pathway, implying its potential strategy for depression. CONCLUSION: CUMS-induced depressive-like behaviors are related to the disturbance of ERS. Furthermore, supplementary N-3 PUFAs might be an effective way to alleviate ERS. © 2023. The Author(s), under exclusive licence to Springer-Verlag GmbH Germany, part of Springer Nature. DOI: 10.1007/s00213-023-06377-9 PMID: 37612456 [Indexed for MEDLINE]"
+    ],
+    "scraped_at": "2026-05-07T04:05:44.420121Z"
+  }
+]
